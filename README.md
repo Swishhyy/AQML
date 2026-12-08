@@ -11,6 +11,7 @@ AQML is intended for research and educational purposes only. Its predictions do 
 ## Relevant Information
 
 - [Installation & Setup](docs/INSTALLATION.md)
+- [Architecture](docs/ARCHITECTURE.md)
 - [Configuration](docs/CONFIGURATION.md)
 - [Usage](docs/USAGE.md)
 - [Contributing](docs/CONTRIBUTING.md)

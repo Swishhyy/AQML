@@ -1,0 +1,13 @@
+[package]
+name = "aqml-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "aqml"
+path = "src/main.rs"
+
+[dependencies]
+aqml-core = { path = "../aqml-core" }
